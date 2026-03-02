@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PrimeiroProjeto</string>
+    <string name="e_mail">E-mail</string>
+    <string name="senha">Senha</string>
+    <string name="login">Login</string>
+    <string name="cadastro">Cadastro</string>
+    <string name="data_validation">Informe seus dados</string>
+</resources>
