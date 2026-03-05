@@ -1,0 +1,20 @@
+package com.example.primeiroprojeto.motivation.helper
+
+class MotivationConstants private constructor(){
+    object Key {
+        const val PERSON_NAME = "personName"
+    }
+
+    object PHRASE {
+        const val ALL = 0
+        const val HAPPY = 1
+        const val SUNNY = 2
+    }
+
+    object LANGUAGE {
+        const val PORTUGUESE = "pt"
+        const val ENGLISH = "en"
+        const val FRENCH = "fr"
+
+    }
+}

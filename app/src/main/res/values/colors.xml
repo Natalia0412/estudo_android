@@ -4,4 +4,7 @@
     <color name="white">#FFFFFFFF</color>
     <color name="green">#2F8752</color>
     <color name="grey">#ADADAD</color>
+    <color name="green2">#08AD7F</color>
+    <color name="purple">#7F2A68</color>
+    <color name="purple_dark">#5F1049</color>
 </resources>

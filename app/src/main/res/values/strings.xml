@@ -5,4 +5,20 @@
     <string name="login">Login</string>
     <string name="cadastro">Cadastro</string>
     <string name="data_validation">Informe seus dados</string>
+    <string name="name">Olá, nome e sobrenome!</string>
+    <string name="aprender">O que vamos aprender hoje?</string>
+    <string name="desen">Desenvolvimento</string>
+    <string name="design">Design</string>
+    <string name="ai">Inteligência Artificial</string>
+    <string name="explorar">Explorar</string>
+    <string name="cursos">Cursos populares</string>
+    <string name="ver">Ver todos</string>
+    <string name="desen_Android">Desenvolvimento Android</string>
+    <string name="android">Android</string>
+    <string name="oKotlin">Olá, %1$s!</string>
+    <string name="salvar">Salvar</string>
+    <string name="vComecar">Vamos Começar?</string>
+    <string name="pNome" translatable="false">Qual o seu nome?</string>
+    <string name="button_nova_frase">Nova frase</string>
+
 </resources>

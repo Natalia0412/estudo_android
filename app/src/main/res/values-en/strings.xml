@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oKotlin">Hello, %1$s!</string>
+    <string name="salvar">Save</string>
+    <string name="vComecar">Shall we start?</string>
+    <string name="pNome" translatable="false">What is your name?</string>
+    <string name="button_nova_frase">New Phrase</string>
+
+</resources>
